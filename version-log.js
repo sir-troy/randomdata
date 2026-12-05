@@ -4,6 +4,14 @@ window.USEFUL_VERSION_LOG = {
   "app": "Random Data Generator",
   "entries": [
     {
+      "version": "1.1",
+      "date": "2026-12-04",
+      "notes": [
+        "An illustrated guide on the page: how it works, tips and common questions",
+        "Easier-to-read chart labels"
+      ]
+    },
+    {
       "version": "1.0",
       "date": "2026-11-16",
       "notes": [
